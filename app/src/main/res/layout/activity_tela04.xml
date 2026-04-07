@@ -1,34 +1,59 @@
-<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#4CAF50"
+    android:background="#7BC77E"
     android:orientation="vertical"
+    android:weightSum="2"
     tools:context=".Tela04">
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="horizontal">
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
 
         <TextView
-            android:id="@+id/textView4"
+            android:id="@+id/parabens"
             android:layout_width="wrap_content"
-            android:layout_height="match_parent"
-            android:gravity="center_vertical"
-            android:text="Você jogou "
-            android:textSize="34sp" />
+            android:layout_height="wrap_content"
+            android:text="Parabéns!"
+            android:textSize="34sp"
+            android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/textView5"
-            android:layout_width="match_parent"
+            android:id="@+id/campoNome"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text=" Vezes"
-            android:textSize="34sp" />
+            android:text="Nome"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+    </LinearLayout>
 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textoTentativas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Número de tentativas:"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/numeroTentativas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="#673AB7"
+            android:textSize="34sp"
+            android:textStyle="bold" />
     </LinearLayout>
 </LinearLayout>

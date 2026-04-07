@@ -1,26 +1,27 @@
 package com.example.pleiades;
 
+import android.content.SharedPreferences;
 import android.os.Bundle;
-
-import androidx.activity.EdgeToEdge;
+import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
 public class Tela04 extends AppCompatActivity {
+
+    private TextView numeroTentativas;
+    private TextView campoNome;
+    private SharedPreferences shared;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_tela04);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
-        });
+
+        numeroTentativas = findViewById(R.id.numeroTentativas);
+        campoNome = findViewById(R.id.campoNome);
+
+        shared = getSharedPreferences("contadorRestart", MODE_PRIVATE);
+        int contador = shared.getInt("contadorRestart", 0);
+
+        numeroTentativas.setText(String.valueOf(contador));
     }
 }
-
-//Não é incrível o NOSSO trabalho?
