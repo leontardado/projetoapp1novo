@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Pleiades"
+rootProject.name = "projetoapp1novo"
 include(":app")
